@@ -1,0 +1,35 @@
+System Message: You're still legally allowed to operate heavy machinery. Barely.
+System Message: Your BAC is so low, you could probably pass a field sobriety test. How disappointing.
+NEW Achievement! "Still Functioning Human Being"
+System Message: The system detects minimal impairment. You're boring the AI.
+System Message: Your liver is currently unimpressed. Try harder next time.
+System Message: At this level, you're basically just drinking expensive water. What's the point?
+System Message: The AI has determined you are... acceptable. For now.
+System Message: You've achieved the "Responsible Adult" status. How pedestrian.
+System Message: Your BAC suggests you might actually remember this tomorrow. How unfortunate.
+System Message: The system notes you're still capable of making rational decisions. How quaint.
+NEW Achievement! "Barely Tipsy" - You're not even trying, are you?
+System Message: At 0.000-0.050, you're basically just warming up. The AI is disappointed.
+System Message: Your impairment level: Negligible. Your fun level: Also negligible.
+System Message: The system calculates your chances of doing something stupid: Low. Too low.
+System Message: You're so sober, you could probably do your taxes right now. How tragic.
+NEW Achievement! "Designated Driver Material"
+System Message: Your BAC is in the "I can still use big words" range. Impressive, I guess.
+System Message: The AI notes you're maintaining basic motor functions. How... responsible.
+System Message: At this level, you're basically just drinking for the taste. Which is sad.
+System Message: Your liver is currently filing a complaint about underutilization.
+System Message: You've achieved "Functionally Sober" status. The AI is unimpressed.
+System Message: The system detects you're still capable of reading this message. How pedestrian.
+System Message: Your BAC suggests you might actually make it home safely. How boring.
+NEW Achievement! "Minimal Fun Detected" - The AI recommends increasing your BAC for optimal experience.
+System Message: At this level, you're basically just hydrating with extra steps.
+System Message: The system notes your decision-making capabilities remain intact. How unfortunate.
+System Message: Your impairment is so low, you could probably still operate a spreadsheet. Tragic.
+NEW Achievement! "Still Capable of Regret"
+System Message: The AI calculates your fun-to-responsibility ratio: Unacceptably low.
+System Message: Your BAC is in the "I remember my name" range. How quaint.
+System Message: The system detects minimal risk of embarrassing yourself. Too bad.
+System Message: At this level, you're basically just drinking expensive juice. What's the point?
+System Message: Your liver is currently filing a report: "Underutilized. Please advise."
+NEW Achievement! "Barely Impaired" - The AI is disappointed in your lack of commitment.
+
